@@ -2,7 +2,7 @@
 title: "OSS in Business WG: What We Built in 2026 and Where We Could Go in 2027"
 subtitle: "The OSS in Business guide has a new website, new chapters, and a wishlist for next year"
 author: swastik-baranwal
-date: 2026-12-10
+date: 2026-12-15
 ---
 
 If you run an OSPO, you probably don't need convincing that open source is good for your company. The people who sign off on the budget often aren't so sure, and the arguments that work on engineers don't always work on them.
@@ -41,7 +41,7 @@ Or go straight to your question:
 
 *How the guide came together in 2026.*
 
-This was a team effort. Six people sent pull requests, and for four of them it was their first time getting changes into the guide. Others reviewed drafts, shared notes, or joined the discussion. In all, we merged 25 pull requests.
+This was a team effort. Seven people sent pull requests, and for five of them it was their first time getting changes into the guide. Others reviewed drafts, shared notes, or joined the discussion. In all, we merged 26 pull requests.
 
 At least 18 people from the community joined our calls. They shared their views and suggested where to take the guide next, and many of those ideas shaped the wishlist below.
 
@@ -79,7 +79,7 @@ Lots of people helped this year, and a few of them did a huge share of the work:
 - [Ana Jimenez Santamaria][ana] set up our [charter][charter], brought Emily's first drafts into the guide, and did the branding and diagrams.
 - [Victor Lu][victor] is writing the chapter on talking to business people and has his own draft for the CRA section. He's also teaming up with CHAOSS on putting a number on open source.
 - [Pavan Kumar][pavan] wrote the buying chapter and is now working on the CRA section.
-- And I ([Swastik Baranwal][swastik]) fixed links, layout, and spelling across the guide to get the website ready.
+- And I ([Swastik Baranwal][swastik]) fixed links, layout, and spelling across the guide to get the website ready, and curated this post.
 
 Thanks also to my co-chair Fernando Eugenio Correa, to Christian Hoeppler for reviewing the Spotify case study, and to Marcel Kurzmann, Alin Jerpelea, Dawn Foster, David Walter, Johannes Kristan, and everyone else who joined our calls and shared their ideas.
 

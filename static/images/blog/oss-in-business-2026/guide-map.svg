@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 452" width="800" height="452" role="img" aria-labelledby="t d" font-family="Nunito, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">A map of the OSS in Business guide</title>
+  <desc id="d">The guide's chapters in three groups, each with the question it answers. Why open source pays off: Business benefits (new in 2026) and Mechanics of open source in business (written in 2025). Doing it well: Buying open source (new in 2026) and Risks and challenges (new in 2026). Context and examples: Digital sovereignty (new in 2026) and the Spotify and Backstage case study (new in 2026). Readers new to open source should start with the Background chapter.</desc>
+  <style>
+    .group { font-size: 13px; font-weight: 700; fill: #016554; letter-spacing: .06em; }
+    .title { font-size: 15px; font-weight: 700; fill: #003c32; }
+    .q { font-size: 14px; fill: #3d5347; }
+    .card { fill: #ffffff; stroke: #dce7df; stroke-width: 1.5; }
+    .new rect { fill: #e8f5d6; }
+    .new text { fill: #2f6300; }
+    .badge text { font-size: 11px; font-weight: 700; letter-spacing: .05em; }
+  </style>
+  <rect width="800" height="452" rx="16" fill="#f1f6ef"/>
+
+  <!-- Entry point -->
+  <rect x="160" y="20" width="480" height="56" rx="12" fill="#ffffff" stroke="#03856f" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="400" y="44" text-anchor="middle" class="title">New to open source? Start with Background.</text>
+  <text x="400" y="64" text-anchor="middle" class="q">Then jump to your question.</text>
+
+  <!-- Column headers -->
+  <text x="20" y="114" class="group">WHY OPEN SOURCE PAYS OFF</text>
+  <text x="280" y="114" class="group">DOING IT WELL</text>
+  <text x="540" y="114" class="group">CONTEXT AND EXAMPLES</text>
+
+  <!-- Column 1 -->
+  <rect class="card" x="20" y="128" width="240" height="116" rx="10"/>
+  <g class="badge new"><rect x="34" y="140" width="48" height="20" rx="10"/><text x="58" y="154" text-anchor="middle">NEW</text></g>
+  <text x="34" y="184" class="title">Business benefits</text>
+  <text x="34" y="208" class="q">What does a business gain</text>
+  <text x="34" y="226" class="q">from open source?</text>
+
+  <rect class="card" x="20" y="256" width="240" height="116" rx="10"/>
+  <text x="34" y="290" class="title">Mechanics of open source</text>
+  <text x="34" y="308" class="title">in business</text>
+  <text x="34" y="334" class="q">How do companies make</text>
+  <text x="34" y="352" class="q">money with it?</text>
+
+  <!-- Column 2 -->
+  <rect class="card" x="280" y="128" width="240" height="116" rx="10"/>
+  <g class="badge new"><rect x="294" y="140" width="48" height="20" rx="10"/><text x="318" y="154" text-anchor="middle">NEW</text></g>
+  <text x="294" y="184" class="title">Buying open source</text>
+  <text x="294" y="208" class="q">How should we buy it?</text>
+
+  <rect class="card" x="280" y="256" width="240" height="116" rx="10"/>
+  <g class="badge new"><rect x="294" y="268" width="48" height="20" rx="10"/><text x="318" y="282" text-anchor="middle">NEW</text></g>
+  <text x="294" y="312" class="title">Risks and challenges</text>
+  <text x="294" y="336" class="q">What could go wrong?</text>
+
+  <!-- Column 3 -->
+  <rect class="card" x="540" y="128" width="240" height="116" rx="10"/>
+  <g class="badge new"><rect x="554" y="140" width="48" height="20" rx="10"/><text x="578" y="154" text-anchor="middle">NEW</text></g>
+  <text x="554" y="184" class="title">Digital sovereignty</text>
+  <text x="554" y="208" class="q">Can open source make us less</text>
+  <text x="554" y="226" class="q">dependent on other countries?</text>
+
+  <rect class="card" x="540" y="256" width="240" height="116" rx="10"/>
+  <g class="badge new"><rect x="554" y="268" width="48" height="20" rx="10"/><text x="578" y="282" text-anchor="middle">NEW</text></g>
+  <text x="554" y="312" class="title">Case study: Spotify</text>
+  <text x="554" y="330" class="title">and Backstage</text>
+  <text x="554" y="354" class="q">Has another company done this?</text>
+
+  <!-- Legend -->
+  <g class="badge new"><rect x="20" y="404" width="48" height="20" rx="10"/><text x="44" y="418" text-anchor="middle">NEW</text></g>
+  <text x="76" y="419" class="q">written in 2026. Mechanics is the only chapter that existed before.</text>
+</svg>

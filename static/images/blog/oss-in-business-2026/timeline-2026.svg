@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 262" width="800" height="262" role="img" aria-labelledby="t d" font-family="Nunito, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">How the OSS in Business guide came together in 2026</title>
+  <desc id="d">A timeline of 2026. February to March: getting organized, with a charter, a chapter plan and first drafts. May: the first case study, on Spotify and Backstage. June to September: the writing moved to a Google Doc, where Emily Omier drafted and the group commented. October: the text came back to GitHub, with longer chapters on benefits and risks and a new chapter on digital sovereignty. November: the buying open source chapter, diagrams and the website.</desc>
+  <style>
+    .month { font-size: 13px; font-weight: 700; fill: #016554; letter-spacing: .06em; }
+    .title { font-size: 15px; font-weight: 700; fill: #003c32; }
+    .q { font-size: 14px; fill: #3d5347; }
+  </style>
+  <rect width="800" height="262" rx="16" fill="#f1f6ef"/>
+
+  <!-- Line, with the Google Doc months drawn dashed -->
+  <line x1="40" y1="70" x2="330" y2="70" stroke="#03856f" stroke-width="3" stroke-linecap="round"/>
+  <line x1="330" y1="70" x2="470" y2="70" stroke="#03856f" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+  <line x1="470" y1="70" x2="760" y2="70" stroke="#03856f" stroke-width="3" stroke-linecap="round"/>
+
+  <g text-anchor="middle">
+    <text x="100" y="44" class="month">FEB – MAR</text>
+    <circle cx="100" cy="70" r="9" fill="#ffffff" stroke="#5aa100" stroke-width="4"/>
+    <text x="100" y="112" class="title">Getting organized</text>
+    <text x="100" y="136" class="q">Charter, chapter plan</text>
+    <text x="100" y="155" class="q">and first drafts</text>
+
+    <text x="250" y="44" class="month">MAY</text>
+    <circle cx="250" cy="70" r="9" fill="#ffffff" stroke="#5aa100" stroke-width="4"/>
+    <text x="250" y="112" class="title">First case study</text>
+    <text x="250" y="136" class="q">Spotify and</text>
+    <text x="250" y="155" class="q">Backstage</text>
+
+    <text x="400" y="44" class="month">JUN – SEP</text>
+    <circle cx="400" cy="70" r="9" fill="#ffffff" stroke="#5aa100" stroke-width="4"/>
+    <text x="400" y="112" class="title">In a Google Doc</text>
+    <text x="400" y="136" class="q">Emily drafts,</text>
+    <text x="400" y="155" class="q">the group comments</text>
+
+    <text x="550" y="44" class="month">OCT</text>
+    <circle cx="550" cy="70" r="9" fill="#ffffff" stroke="#5aa100" stroke-width="4"/>
+    <text x="550" y="112" class="title">Back on GitHub</text>
+    <text x="550" y="136" class="q">Longer benefits and</text>
+    <text x="550" y="155" class="q">risks chapters, new</text>
+    <text x="550" y="174" class="q">sovereignty chapter</text>
+
+    <text x="700" y="44" class="month">NOV</text>
+    <circle cx="700" cy="70" r="9" fill="#5aa100" stroke="#5aa100" stroke-width="4"/>
+    <text x="700" y="112" class="title">Ready to read</text>
+    <text x="700" y="136" class="q">Buying chapter,</text>
+    <text x="700" y="155" class="q">diagrams and</text>
+    <text x="700" y="174" class="q">the website</text>
+  </g>
+
+  <text x="40" y="232" class="q">Dashed: the writing happened in a Google Doc, so the repository was quiet.</text>
+</svg>

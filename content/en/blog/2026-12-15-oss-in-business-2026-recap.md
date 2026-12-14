@@ -79,7 +79,7 @@ Lots of people helped this year, and a few of them did a huge share of the work:
 - [Ana Jimenez Santamaria][ana] set up our [charter][charter], brought Emily's first drafts into the guide, and did the branding and diagrams.
 - [Victor Lu][victor] is writing the chapter on talking to business people and has his own draft for the CRA section. He's also teaming up with CHAOSS on putting a number on open source.
 - [Pavan Kumar][pavan] wrote the buying chapter and is now working on the CRA section.
-- And I ([Swastik Baranwal][swastik]) fixed links, layout, and spelling across the guide to get the website ready, and curated this post.
+- And I ([Swastik Baranwal][swastik]) ran and moderated our bi-weekly calls, fixed links, layout, and spelling across the guide to get the website ready, and curated this post.
 
 Thanks also to my co-chair Fernando Eugenio Correa, to Christian Hoeppler for reviewing the Spotify case study, and to Marcel Kurzmann, Alin Jerpelea, Dawn Foster, David Walter, Johannes Kristan, and everyone else who joined our calls and shared their ideas.
 

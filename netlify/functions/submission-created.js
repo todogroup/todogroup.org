@@ -32,8 +32,8 @@ exports.handler = async (event) => {
   const { payload } = JSON.parse(event.body || '{}');
   if (!payload || payload.form_name !== FORM_NAME) return { statusCode: 200 };
 
-  const token = process.env.WG_ISSUES_GITHUB_TOKEN;
-  if (!token) throw new Error('WG_ISSUES_GITHUB_TOKEN is not set');
+  const token = process.env.AGENTICAI_WG_ISSUES_GITHUB;
+  if (!token) throw new Error('AGENTICAI_WG_ISSUES_GITHUB is not set');
 
   const response = await fetch(`https://api.github.com/repos/${REPO}/issues`, {
     method: 'POST',

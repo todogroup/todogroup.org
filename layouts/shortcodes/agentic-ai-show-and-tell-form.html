@@ -1,0 +1,75 @@
+<form class="nomination-form survey-form" name="agentic-ai-show-and-tell" method="POST" action="{{ "working-groups/agentic-ai/show-and-tell/thanks/" | relURL }}" data-netlify="true" netlify-honeypot="bot-field" aria-label="Agentic AI working group show and tell proposal">
+  <input type="hidden" name="form-name" value="agentic-ai-show-and-tell">
+  <p hidden><label>Leave this field empty: <input name="bot-field" autocomplete="off" tabindex="-1"></label></p>
+  <p class="nomination-form__intro">Fields marked * are required.</p>
+
+  <fieldset>
+    <legend>Your details</legend>
+    <div class="nomination-form__field">
+      <label for="sat-name">Full name <span aria-hidden="true">*</span></label>
+      <input id="sat-name" name="name" type="text" autocomplete="name" maxlength="200" required>
+    </div>
+    <div class="nomination-form__field">
+      <label for="sat-email">Email address <span aria-hidden="true">*</span></label>
+      <p id="sat-email-help" class="nomination-form__help">We’ll only use this to contact you about your proposal and scheduling.</p>
+      <input id="sat-email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="sat-email-help" required>
+    </div>
+    <div class="nomination-form__field">
+      <label for="sat-org">Organization <span aria-hidden="true">*</span></label>
+      <input id="sat-org" name="organization" type="text" autocomplete="organization" maxlength="200" required>
+    </div>
+    <div class="nomination-form__field">
+      <label for="sat-github">GitHub handle <span aria-hidden="true">*</span></label>
+      <p id="sat-github-help" class="nomination-form__help">If you don’t have a GitHub account, enter N/A.</p>
+      <input id="sat-github" name="github" type="text" maxlength="100" autocapitalize="none" spellcheck="false" aria-describedby="sat-github-help" required>
+    </div>
+    <div class="nomination-form__field">
+      <label for="sat-slack">TODO Group Slack handle</label>
+      <input id="sat-slack" name="slack" type="text" maxlength="100" autocapitalize="none" spellcheck="false">
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Your session</legend>
+    <div class="nomination-form__field">
+      <label for="sat-title">Session title <span aria-hidden="true">*</span></label>
+      <input id="sat-title" name="title" type="text" maxlength="150" required>
+    </div>
+    <fieldset class="nomination-form__field survey-group">
+      <legend class="survey-group__legend">Which topic fits your session best? <span aria-hidden="true">*</span></legend>
+      <div class="survey-options">
+        <label class="survey-option"><input type="radio" name="topic" value="AI-assisted OSPO workflows" required><span>AI-assisted OSPO workflows</span></label>
+        <label class="survey-option"><input type="radio" name="topic" value="AI governance and open source"><span>AI governance and open source</span></label>
+      </div>
+    </fieldset>
+    <div class="nomination-form__field">
+      <label for="sat-summary">What would you like to share? <span aria-hidden="true">*</span></label>
+      <p id="sat-summary-help" class="nomination-form__help">Describe the workflow, tool, experiment, or governance challenge you’d present.</p>
+      <textarea id="sat-summary" name="summary" rows="6" maxlength="5000" aria-describedby="sat-summary-help" required></textarea>
+    </div>
+    <div class="nomination-form__field">
+      <label for="sat-takeaways">What can OSPO practitioners take away from it? <span aria-hidden="true">*</span></label>
+      <textarea id="sat-takeaways" name="takeaways" rows="4" maxlength="3000" required></textarea>
+    </div>
+    <div class="nomination-form__field">
+      <label for="sat-links">Related links</label>
+      <p id="sat-links-help" class="nomination-form__help">Repositories, slides, demos, or posts, one per line.</p>
+      <textarea id="sat-links" name="links" rows="3" maxlength="2000" aria-describedby="sat-links-help"></textarea>
+    </div>
+    <div class="nomination-form__field">
+      <label for="sat-timing">Preferred timing in 2027</label>
+      <p id="sat-timing-help" class="nomination-form__help">A month or quarter that works for you.</p>
+      <input id="sat-timing" name="timing" type="text" maxlength="200" aria-describedby="sat-timing-help">
+    </div>
+  </fieldset>
+
+  <div class="nomination-form__notice">
+    <h2>How your proposal will be reviewed</h2>
+    <p>Your session details will be published as a public issue in the <a href="https://github.com/todogroup/working-groups/issues?q=label%3Aagentic-ai-ospo">TODO Group working groups repository</a>. Your name, email address, organization, and GitHub and Slack handles will not be published. The working group chairs will review the proposal and vote, and we’ll contact you about the outcome and scheduling.</p>
+    <p>Proposals are collected through Netlify Forms. Please do not include confidential information. See the <a href="https://www.linuxfoundation.org/privacy">Linux Foundation Privacy Policy</a>.</p>
+    <p>Show and tell sessions are held under the <a href="https://www.chathamhouse.org/about-us/chatham-house-rule">Chatham House Rule</a> and are not recorded. If you’d like, we can include your name and materials in the meeting notes and on this website.</p>
+    <label class="survey-option"><input type="checkbox" name="credit" value="yes"><span>Include my name and materials in the meeting notes and on the website.</span></label>
+    <label class="survey-option"><input type="checkbox" name="consent" value="yes" required><span>I agree that my proposal can be published as described above. <span aria-hidden="true">*</span></span></label>
+  </div>
+  <button type="submit" class="button">Submit proposal</button>
+</form>

@@ -18,12 +18,12 @@
 </style>
 {{ end }}
 
-{{ if or (.HasShortcode "steering-committee-application") (.HasShortcode "member-survey") }}
+{{ if or (.HasShortcode "steering-committee-application") (.HasShortcode "member-survey") (.HasShortcode "agentic-ai-show-and-tell-form") }}
 {{ $formStyle := resources.Get "css/steering-committee-application.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $formStyle.RelPermalink }}" integrity="{{ $formStyle.Data.Integrity }}">
 {{ end }}
 
-{{ if .HasShortcode "member-survey" }}
+{{ if or (.HasShortcode "member-survey") (.HasShortcode "agentic-ai-show-and-tell-form") }}
 {{ $surveyStyle := resources.Get "css/member-survey.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $surveyStyle.RelPermalink }}" integrity="{{ $surveyStyle.Data.Integrity }}">
 {{ end }}

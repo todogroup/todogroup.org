@@ -161,7 +161,8 @@
       "location": "Barcelona, Spain",
       "lat": 41.4036,
       "lng": 2.1894,
-      "country": "es"
+      "country": "es",
+      "image": "/images/events/ospology-barcelona-2027.jpg"
     }
   }
 }

@@ -1,0 +1,42 @@
+name: Sync OCG events
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-ocg-events
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'todogroup/todogroup.org'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Refresh data/ocg_events.json
+        run: node scripts/sync-ocg-events.cjs
+
+      - name: Open or update pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/sync-ocg-events
+          add-paths: data/ocg_events.json
+          commit-message: Sync events from Open Community Groups
+          title: Sync events from Open Community Groups
+          body: |
+            Automated refresh of `data/ocg_events.json` from the TODO Group community on Open Community Groups, made by `scripts/sync-ocg-events.cjs`.
+
+            Review new or changed events (titles, cities, countries) before merging; fix any with `overrides` in `data/ocg_groups.json`.
+          signoff: true
+          delete-branch: true

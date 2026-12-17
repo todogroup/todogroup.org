@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 262" width="800" height="262" role="img" aria-labelledby="t d" font-family="Nunito, 'Segoe UI', Helvetica, Arial, sans-serif">
   <title id="t">How the OSS in Business guide came together in 2026</title>
-  <desc id="d">A timeline of 2026. February to March: getting organized, with a charter, a chapter plan and first drafts. May: the first case study, on Spotify and Backstage. June to September: the writing moved to a Google Doc, where Emily Omier drafted and the group commented. October: the text came back to GitHub, with longer chapters on benefits and risks and a new chapter on digital sovereignty. November: the buying open source chapter, diagrams and the website.</desc>
+  <desc id="d">A timeline of 2026. February to March: getting organized, with a charter, a chapter plan and first drafts. May: the first case study, on Spotify and Backstage. June to September: we drafted the content in a Google Doc with peer review. October: the text came back to GitHub, with longer chapters on benefits and risks and a new chapter on digital sovereignty. November: the buying open source chapter, diagrams and the website.</desc>
   <style>
     .month { font-size: 13px; font-weight: 700; fill: #016554; letter-spacing: .06em; }
     .title { font-size: 15px; font-weight: 700; fill: #003c32; }
@@ -29,8 +29,8 @@
     <text x="400" y="44" class="month">JUN – SEP</text>
     <circle cx="400" cy="70" r="9" fill="#ffffff" stroke="#5aa100" stroke-width="4"/>
     <text x="400" y="112" class="title">In a Google Doc</text>
-    <text x="400" y="136" class="q">Emily drafts,</text>
-    <text x="400" y="155" class="q">the group comments</text>
+    <text x="400" y="136" class="q">Drafting with</text>
+    <text x="400" y="155" class="q">peer review</text>
 
     <text x="550" y="44" class="month">OCT</text>
     <circle cx="550" cy="70" r="9" fill="#ffffff" stroke="#5aa100" stroke-width="4"/>

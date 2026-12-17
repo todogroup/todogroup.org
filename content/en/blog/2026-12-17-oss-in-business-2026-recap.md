@@ -2,7 +2,7 @@
 title: "OSS in Business WG: What We Built in 2026 and Where We Could Go in 2027"
 subtitle: "The OSS in Business guide has a new website, new chapters, and a wishlist for next year"
 author: swastik-baranwal
-date: 2026-12-15
+date: 2026-12-17
 ---
 
 If you run an OSPO, you probably don't need convincing that open source is good for your company. The people who sign off on the budget often aren't so sure, and the arguments that work on engineers don't always work on them.
@@ -17,7 +17,7 @@ This year the guide got its own website at [ossbusinessguide.todogroup.org][guid
 
 ## Where to start reading
 
-Almost all of the guide was written this year.[^words] Only the mechanics chapter is older than that.
+Almost all of the guide was written this year. Only the mechanics chapter is older than that.
 
 You don't have to read the whole thing. This map shows how it fits together:
 
@@ -37,7 +37,7 @@ Or go straight to your question:
 
 ## How 2026 went
 
-![A timeline of 2026. February to March: getting organized, with a charter, a chapter plan and first drafts. May: the first case study, on Spotify and Backstage. June to September: the writing moved to a Google Doc, where Emily Omier drafted and the group commented. October: the text came back to GitHub, with longer chapters on benefits and risks and a new chapter on digital sovereignty. November: the buying open source chapter, diagrams and the website.](/images/blog/oss-in-business-2026/timeline-2026.svg)
+![A timeline of 2026. February to March: getting organized, with a charter, a chapter plan and first drafts. May: the first case study, on Spotify and Backstage. June to September: we drafted the content in a Google Doc with peer review. October: the text came back to GitHub, with longer chapters on benefits and risks and a new chapter on digital sovereignty. November: the buying open source chapter, diagrams and the website.](/images/blog/oss-in-business-2026/timeline-2026.svg)
 
 *How the guide came together in 2026.*
 
@@ -84,8 +84,6 @@ Lots of people helped this year, and a few of them did a huge share of the work:
 Thanks also to my co-chair Fernando Eugenio Correa, to Christian Hoeppler for reviewing the Spotify case study, and to Marcel Kurzmann, Alin Jerpelea, Dawn Foster, David Walter, Johannes Kristan, and everyone else who joined our calls and shared their ideas.
 
 The guide is under [CC BY 4.0][cc-by], so reuse it however you like, just give credit. And if it helps you win a budget conversation, we'd love to hear about it.
-
-[^words]: The guide grew from about 4,400 words in February to more than 26,000 at the end of November.
 
 [benefits]: https://ossbusinessguide.todogroup.org/040-benefits/
 [mechanics]: https://ossbusinessguide.todogroup.org/050-mechanics-of-os-in-business/

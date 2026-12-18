@@ -2,12 +2,12 @@
 title: "OSS in Business WG: What We Built in 2026 and Where We Could Go in 2027"
 subtitle: "The OSS in Business guide has a new website, new chapters, and a wishlist for next year"
 author: swastik-baranwal
-date: 2026-12-17
+date: 2026-12-20
 ---
 
-If you run an OSPO, you probably don't need convincing that open source is good for your company. The people who sign off on the budget often aren't so sure, and the arguments that work on engineers don't always work on them.
+If you run an OSPO, you probably don't need convincing that open source is good for your company. The people who sign off on the budget often aren't so sure, and the arguments that work on engineers don't always work on managers.
 
-That's why the [OSS in Business WG](/working-groups/oss-in-business/) is writing a guide. It's for anyone who has to explain open source to finance, procurement, or leadership, and it doesn't pretend open source is always the right answer.
+That's why the [OSS in Business WG](/working-groups/oss-in-business/) is writing a guide. It's for anyone who has to explain open source to finance, procurement, or leadership, especially if software isn't your main business but keeps your operations running. The guide also doesn't pretend that open source is always the right answer.
 
 This year the guide got its own website at [ossbusinessguide.todogroup.org][guide]. The source is in the [ospology repository][source] on GitHub.
 
@@ -17,7 +17,7 @@ This year the guide got its own website at [ossbusinessguide.todogroup.org][guid
 
 ## Where to start reading
 
-Almost all of the guide was written this year. Only the mechanics chapter is older than that.
+Most of the guide was written this year.
 
 You don't have to read the whole thing. This map shows how it fits together:
 
@@ -47,16 +47,16 @@ At least 18 people from the community joined our calls. They shared their views 
 
 ## Our wishlist for 2027
 
-The guide isn't done yet, and plenty of the [table of contents][toc] still says TODO. Here's what we'd like to tackle next, depending on who joins. Some of it is already on our [v2 roadmap][v2-roadmap].
+The guide isn't done yet, and some of the [table of contents][toc] still says TODO. Here's what we'd like to tackle next, depending on who joins. A few of these items are already on our [v2 roadmap][v2-roadmap].
 
 - **The C-level Edition.** This is the next big step in our [charter][charter]. Once the guide is mature enough, the plan is to turn the most important parts into a shorter edition for executives and business leaders.
 - **Talking to business people.** A CFO and a lawyer need to hear different things. Victor Lu has [taken on][stakeholders] this chapter, which is only an outline so far.
 - **More case studies.** Spotify is our only one so far. We'd love more, including from companies outside software and stories where things didn't work out.
-- **The Cyber Resilience Act (CRA).** This EU law [applies in full from December 11, 2027][cra-dates]. Pavan Kumar has started an [early draft][cra-draft] on what it means for open source, and the group will review it alongside Victor Lu's own draft.
-- **Putting a number on open source.** What do you get back from contributing, and what's open source worth in an acquisition? Victor has [started working on this][quantify] with the CHAOSS community.
+- **The Cyber Resilience Act (CRA).** This EU law [applies in full from December 11, 2027][cra-dates]. Pavan Kumar GP has started an [early draft][cra-draft] on what it means for open source, and the group will review it alongside Victor Lu's own draft.
+- **Putting numbers on open source.** What do you get back from contributing, and what's open source worth in an acquisition? Victor has [started working on this][quantify] with the CHAOSS community.
 - **A conclusion.** The guide still doesn't have one. Pavan has [offered to write it][conclusion].
 
-We'd also like to write about OSPO budgets, deciding what to open source, how using and contributing pay off differently, and when to run an open AI model yourself instead of paying for a hosted one.
+We'd also like to write about OSPO budgets, deciding what to open source, and how using and contributing pay off differently.
 
 ## Come and help
 
@@ -77,8 +77,8 @@ Lots of people helped this year, and a few of them did a huge share of the work:
 - [Sven Erik Jeroschewski][sven] edited the opening chapters, reorganized the guide, and tidied it up after the move from Google Docs.
 - [Cornelius Schumacher][cornelius] wrote the mechanics chapter, planned the table of contents and how the chapters fit together, and reviewed this post.
 - [Ana Jimenez Santamaria][ana] set up our [charter][charter], brought Emily's first drafts into the guide, and did the branding and diagrams.
-- [Victor Lu][victor] is writing the chapter on talking to business people and has his own draft for the CRA section. He's also teaming up with CHAOSS on putting a number on open source.
-- [Pavan Kumar][pavan] wrote the buying chapter and is now working on the CRA section.
+- [Victor Lu][victor] is writing the chapter on talking to business people and has his own draft for the CRA section. He's also teaming up with CHAOSS on putting numbers on open source.
+- [Pavan Kumar GP][pavan] wrote the buying chapter and is now working on the CRA section.
 - And I ([Swastik Baranwal][swastik]) ran and moderated our bi-weekly calls, fixed links, layout, and spelling across the guide to get the website ready, and curated this post.
 
 Thanks also to my co-chair Fernando Eugenio Correa, to Christian Hoeppler for reviewing the Spotify case study, and to Marcel Kurzmann, Alin Jerpelea, Dawn Foster, David Walter, Johannes Kristan, and everyone else who joined our calls and shared their ideas.

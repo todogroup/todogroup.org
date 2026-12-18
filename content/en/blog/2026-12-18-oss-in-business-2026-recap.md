@@ -2,7 +2,7 @@
 title: "OSS in Business WG: What We Built in 2026 and Where We Could Go in 2027"
 subtitle: "The OSS in Business guide has a new website, new chapters, and a wishlist for next year"
 author: swastik-baranwal
-date: 2026-12-20
+date: 2026-12-18
 ---
 
 If you run an OSPO, you probably don't need convincing that open source is good for your company. The people who sign off on the budget often aren't so sure, and the arguments that work on engineers don't always work on managers.

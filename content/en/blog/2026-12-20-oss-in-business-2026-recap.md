@@ -54,7 +54,7 @@ The guide isn't done yet, and some of the [table of contents][toc] still says TO
 - **More case studies.** Spotify is our only one so far. We'd love more, including from companies outside software and stories where things didn't work out.
 - **The Cyber Resilience Act (CRA).** This EU law [applies in full from December 11, 2027][cra-dates]. Pavan Kumar GP has started an [early draft][cra-draft] on what it means for open source, and the group will review it alongside Victor Lu's own draft.
 - **Putting numbers on open source.** What do you get back from contributing, and what's open source worth in an acquisition? Victor has [started working on this][quantify] with the CHAOSS community.
-- **A conclusion.** The guide still doesn't have one. Pavan has [offered to write it][conclusion].
+- **A conclusion.** The guide still doesn't have one. Pavan Kumar GP has [offered to write it][conclusion].
 
 We'd also like to write about OSPO budgets, deciding what to open source, and how using and contributing pay off differently.
 

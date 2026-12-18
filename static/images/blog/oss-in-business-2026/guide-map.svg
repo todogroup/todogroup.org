@@ -61,5 +61,5 @@
 
   <!-- Legend -->
   <g class="badge new"><rect x="20" y="404" width="48" height="20" rx="10"/><text x="44" y="418" text-anchor="middle">NEW</text></g>
-  <text x="76" y="419" class="q">written in 2026. Mechanics is the only chapter that existed before.</text>
+  <text x="76" y="419" class="q">written in 2026</text>
 </svg>

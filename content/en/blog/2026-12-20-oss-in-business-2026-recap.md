@@ -76,7 +76,7 @@ Lots of people helped this year, and a few of them did a huge share of the work:
 - [Emily Omier][emily] wrote most of the draft, including the benefits, risks, and modern software engineering chapters and the Spotify case study.
 - [Sven Erik Jeroschewski][sven] edited the opening chapters, reorganized the guide, tidied it up after the move from Google Docs, and reviewed this post.
 - [Cornelius Schumacher][cornelius] wrote the mechanics chapter, planned the table of contents and how the chapters fit together, and reviewed this post.
-- [Ana Jimenez Santamaria][ana] set up our [charter][charter], brought Emily's first drafts into the guide, and did the branding and diagrams.
+- [Ana Jimenez Santamaria][ana] set up our [charter][charter], brought Emily's first drafts into the guide, did the branding and diagrams, and reviewed this post.
 - [Victor Lu][victor] is writing the chapter on talking to business people and has his own draft for the CRA section. He's also teaming up with CHAOSS on putting numbers on open source.
 - [Pavan Kumar GP][pavan] wrote the buying chapter and is now working on the CRA section.
 - And I ([Swastik Baranwal][swastik]) ran and moderated our bi-weekly calls, fixed links, layout, and spelling across the guide to get the website ready, and curated this post.
